@@ -13,7 +13,7 @@ AI Engineering student focused on **practical, deployable machine learning**—e
 
 ## Publication
 
-- **AI-Powered Deepfake Detection in Biometric Systems** (Sep 2025) — doi: `10.1109/asyu67174.2025.11208454`
+- **AI-Powered Deepfake Detection in Biometric Systems** (Sep 2025) — DOI: [`10.1109/asyu67174.2025.11208454`](https://doi.org/10.1109/asyu67174.2025.11208454)
 
 ## Tech I use
 
@@ -24,5 +24,5 @@ AI Engineering student focused on **practical, deployable machine learning**—e
 
 ## Contact
 
-- **Email**: `mehmetaltintas.tr@gmail.com`
-- **LinkedIn**: `https://linkedin.com/in/mehmet-altintas/`
+- **Email**: [`mehmetaltintas.tr@gmail.com`](mailto:mehmetaltintas.tr@gmail.com)
+- **LinkedIn**: [linkedin.com/in/mehmet-altintas](https://linkedin.com/in/mehmet-altintas/)
